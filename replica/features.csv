@@ -1,0 +1,31 @@
+feature,area,priority,original,clone,notes
+Local photo timeline,browse,must,yes,yes,Implemented with MediaStore images grouped by date
+Local video timeline,browse,must,yes,partial,Video entries are indexed; thumbnail decoding is not configured or verified and in-app playback is not implemented
+Date-based media grouping,browse,must,yes,yes,Timeline sections use localized date headings
+Media permission handling,permissions,must,yes,partial,Runtime media permission request exists; partial access edge handling needs device testing
+Album listing,albums,must,yes,yes,Albums grouped from MediaStore bucket names
+Open album,browse,must,yes,yes,Album filtering implemented
+Favourites,browse,must,yes,yes,Local favourite IDs persisted in SharedPreferences
+Search by filename,search,must,yes,yes,Local substring search implemented
+Search by date,search,should,yes,no,Not implemented in starter
+Search by tag,search,should,yes,no,Tagging/search index deferred
+Full-screen photo viewer,viewer,must,yes,partial,Dialog preview only; dedicated immersive viewer deferred
+Quick media information,viewer,should,yes,partial,Shows basic album/date/name context; EXIF and full metadata deferred
+Trash bin,management,should,yes,no,Deferred
+Restore trashed media,management,should,yes,no,Deferred with trash bin
+Custom albums,albums,should,yes,no,Device albums are read-only in first slice
+Album groups,albums,could,yes,no,Deferred
+Media tagging,organization,should,yes,no,Deferred
+Secure folder,privacy,should,yes,no,Deferred; cryptographic storage requires separate threat model and key handling
+Biometric unlock,privacy,could,yes,no,Deferred
+Offline image editing,editing,should,yes,no,Deferred
+Video editor,editing,could,yes,no,Deferred
+Immich cloud backup,cloud,should,yes,no,No cloud account or sync implementation in starter
+Immich favourites sync,cloud,could,yes,no,Deferred
+Cloud/network share browsing,storage,could,yes,no,Deferred
+RSAF / SMB / FTP / S3 / SSH providers,storage,could,yes,no,Third-party provider capability not included
+Copy and move media,management,should,yes,no,Deferred; requires SAF and MediaStore write flows
+Theme customization,settings,could,yes,no,Settings screen is informational placeholder only
+Privacy-first permission gate,privacy,must,yes,partial,Explicit user grant; permission denial states require device QA
+External media sharing,sharing,could,yes,no,Deferred
+Localization,quality,could,yes,no,Starter strings are English; localization is planned
